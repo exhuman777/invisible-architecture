@@ -1,123 +1,99 @@
-# The Invisible Architecture
+```text
+               _____   ___    ___________ ________  __    ______
+              /  _/ | / / |  / /  _/ ___//  _/ __ )/ /   / ____/
+              / //  |/ /| | / // / \__ \ / // __  / /   / __/
+            _/ // /|  / | |/ // / ___/ // // /_/ / /___/ /___
+           /___/_/ |_/  |___/___//____/___/_____/_____/_____/
 
-> **Po polsku:** Niewidzialna Architektura to baza wiedzy dla vibecoderów: esej w 13 rozdziałach o tym, jak działa internet (DNS, API, GitHub, kontenery, bazy, serwery, serverless, CDN, MCP i AI), i 16 poradników o vibecodingu, MCP, agentach AI i wyborze stosu. Polska wersja, przetłumaczona i sprawdzona na oficjalnych stronach 7.11.2026, leży w katalogu [`pl/`](pl/README.md), a na stronie z interakcjami czytasz ją na **[tukamil.com/niewidzialna-architektura](https://tukamil.com/niewidzialna-architektura/)**. Zacznij od [eseju](pl/esej.md) albo [MCP po polsku](pl/mcp.md).
 
-**A vibecoding knowledge base for the modern web**
-
-What started as a poetic visual essay about web infrastructure (`index.html`, 13 interactive chapters) expanded into a complete knowledge base for vibecoders. Tools, services, patterns, complete stack recipes. Both human-readable guides and machine-readable agent context.
-
----
-
-## Quick Links
-
-[![Live Essay](https://img.shields.io/badge/Live-Essay-blue)](index.html)
-[![Guides](https://img.shields.io/badge/Docs-Guides-green)](guides/)
-[![Reference](https://img.shields.io/badge/Docs-Reference-orange)](reference/)
-[![Patterns](https://img.shields.io/badge/Docs-Patterns-purple)](patterns/)
-[![Stacks](https://img.shields.io/badge/Docs-Stacks-red)](stacks/)
-[![Agent Context](https://img.shields.io/badge/AI-.agent-black)](.agent/)
-
----
-
-## File Map
+    ___    ____  ________  ________________________________  ______  ______
+   /   |  / __ \/ ____/ / / /  _/_  __/ ____/ ____/_  __/ / / / __ \/ ____/
+  / /| | / /_/ / /   / /_/ // /  / / / __/ / /     / / / / / / /_/ / __/
+ / ___ |/ _, _/ /___/ __  // /  / / / /___/ /___  / / / /_/ / _, _/ /___
+/_/  |_/_/ |_|\____/_/ /_/___/ /_/ /_____/\____/ /_/  \____/_/ |_/_____/
 
 ```
+
+<p align="center"><b>A poetic map of the modern internet.</b><br>For vibecoders, builders, and the curious.</p>
+
+<p align="center">
+  <a href="guides/">Guides</a> ·
+  <a href="reference/">Reference</a> ·
+  <a href="patterns/">Patterns</a> ·
+  <a href="stacks/">Stacks</a> ·
+  <a href=".agent/">Agent context</a> ·
+  <a href="pl/README.md">Po polsku</a>
+</p>
+
+---
+
+## What it is
+
+A knowledge base for people who build with AI. It starts with an interactive essay in 13 chapters on how the web works: DNS, APIs, GitHub, containers, databases, servers, serverless, CDNs, MCP and AI. Around the essay sit guides, reference catalogs, patterns and full stack recipes.
+
+Every doc is written for two readers. Humans get Markdown. Coding agents get structured YAML in `.agent/`.
+
+## Why
+
+Vibecoding works better when you know what the AI is wiring together. This repo explains the pieces, then gives you defaults you can copy: which stack, which tool, which prompt pattern.
+
+## Quick start
+
+Read the essay: open `index.html` in a browser.
+
+Or run the local server (needs [Bun](https://bun.com)):
+
+```bash
+bun install
+bun run dev    # serves on http://localhost:3000
+```
+
+Then pick a path:
+
+| You want to | Start with |
+| --- | --- |
+| Learn the core loop | [`guides/vibecoding-playbook.md`](guides/vibecoding-playbook.md) |
+| Pick a stack | [`guides/stack-selection.md`](guides/stack-selection.md) |
+| Understand MCP | [`guides/mcp-ecosystem.md`](guides/mcp-ecosystem.md) |
+| Build with agents | [`guides/agent-workflows.md`](guides/agent-workflows.md) |
+| Compare coding tools | [`guides/ai-coding-tools.md`](guides/ai-coding-tools.md) |
+| Write a `CLAUDE.md` | [`patterns/claude-md.md`](patterns/claude-md.md) |
+
+## Polish version
+
+The full set exists in Polish: the essay plus 16 guides, translated and re-checked against official sources on 7 Nov 2026. Files live in [`pl/`](pl/README.md). The interactive version lives at **[tukamil.com/niewidzialna-architektura](https://tukamil.com/niewidzialna-architektura/)**.
+
+Po polsku: zacznij od [eseju](pl/esej.md) albo [MCP po polsku](pl/mcp.md).
+
+## Structure
+
+```text
 invisible-architecture/
-├── index.html                    # Interactive visual essay (13 chapters)
-├── README.md                     # You are here
-├── AGENTS.md                     # Instructions for coding agents (agents.md); CLAUDE.md = @AGENTS.md
-│
-├── guides/
-│   ├── vibecoding-playbook.md    # Core vibecoding methodology
-│   ├── mcp-ecosystem.md          # MCP protocol guide
-│   ├── stack-selection.md        # Decision trees by project type
-│   ├── agent-workflows.md        # Agent patterns + orchestration
-│   └── ai-coding-tools.md       # Tool comparison (Cursor, Claude Code, Copilot, etc.)
-│
-├── reference/
-│   ├── services-catalog.md       # Infrastructure services catalog
-│   ├── ai-inference-providers.md # AI providers + models + pricing
-│   ├── mcp-directory.md          # MCP registries, servers, clients
-│   ├── agent-frameworks.md       # Framework comparison (LangChain, CrewAI, etc.)
-│   ├── vector-databases.md       # Vector DB comparison
-│   └── claude-code-state-2026-11.md  # Claude Code + AGENTS.md/Agent Skills, dated snapshot (13 Nov 2026)
-│
-├── patterns/
-│   ├── claude-md.md              # CLAUDE.md patterns + examples
-│   ├── project-scaffolding.md    # Scaffolding projects with AI
-│   ├── prompt-patterns.md        # Prompt engineering for code
-│   └── debugging-with-ai.md     # AI debugging workflow
-│
-├── stacks/
-│   ├── solo-saas.md              # Solo founder SaaS stack
-│   ├── ai-app.md                 # AI-powered app stack
-│   ├── static-site.md            # Static/portfolio stack
-│   └── api-service.md            # API backend stack
-│
-├── pl/                           # Polska wersja (esej + 16 poradników), tukamil.com/niewidzialna-architektura
-│
-└── .agent/
-    ├── README.md                 # Agent loading instructions
-    ├── services.yml              # Structured service data
-    ├── mcp-servers.yml           # Structured MCP data
-    ├── stack-decisions.yml       # Decision tree data
-    └── vibecoding-rules.md       # Condensed methodology
+├── index.html      interactive essay, 13 chapters
+├── guides/         methodology and workflows
+├── reference/      catalogs: services, AI providers, MCP, frameworks, vector DBs
+├── patterns/       CLAUDE.md, scaffolding, prompts, debugging with AI
+├── stacks/         blueprints: solo SaaS, AI app, static site, API service
+├── pl/             Polish edition
+├── .agent/         machine-readable context for coding agents
+├── AGENTS.md       instructions for agents working on this repo
+└── CLAUDE.md       one line: @AGENTS.md
 ```
 
----
+## For AI agents
 
-## For Humans
+The repo follows the [AGENTS.md](https://agents.md/) standard. `CLAUDE.md` holds one line, `@AGENTS.md`. Background: [`patterns/claude-md.md`](patterns/claude-md.md#agentsmd-one-file-for-every-agent).
 
-Four directories, each with a distinct purpose:
-
-### `guides/`
-Methodology and workflow. Start with `vibecoding-playbook.md` for the core loop, then branch into MCP, stack selection, agent workflows, or tool comparisons based on what you need.
-
-### `reference/`
-Catalog-style docs. Services, AI providers, MCP servers, agent frameworks, vector databases. Each file covers one domain with comparison tables, pricing notes, and recommendations.
-
-### `patterns/`
-Practical recipes. How to structure `CLAUDE.md` files, scaffold projects with AI, write effective prompts for code generation, and debug using AI assistants.
-
-### `stacks/`
-Complete stack blueprints by project type. Each file walks through a specific archetype (solo SaaS, AI app, static site, API service) with concrete tool choices, deployment setup, and cost estimates.
-
----
-
-## For AI Agents
-
-This repo follows the [AGENTS.md](https://agents.md/) standard: instructions for coding agents working on it live in [`AGENTS.md`](AGENTS.md), and `CLAUDE.md` is one line, `@AGENTS.md`. How and why: [`patterns/claude-md.md`](patterns/claude-md.md#agentsmd-one-file-for-every-agent).
-
-The `.agent/` directory contains structured, machine-readable context designed for AI coding assistants.
-
-See [`.agent/README.md`](.agent/README.md) for loading instructions.
-
-Key idea: agents should load `vibecoding-rules.md` as base context, then selectively load YAML files based on the user's task. The YAML files provide structured data that agents can reason over without parsing prose.
-
----
+Load `.agent/vibecoding-rules.md` first, then only the YAML files the task needs. Details in [`.agent/README.md`](.agent/README.md).
 
 ## In practice: Agencja Agentów
 
-The same method runs my agent agency, [Agencja Agentów](https://www.cyfrowypomocnik.com/#agenci): ready-made Claude agents for small businesses, installed into a private company folder on GitHub. Each folder uses open standards only:
-
-| File | What | Standard |
-|---|---|---|
-| `AGENTS.md` | agent role, rules, file map | [AGENTS.md](https://agents.md/) |
-| `CLAUDE.md` | one line `@AGENTS.md` | [Claude Code memory](https://code.claude.com/docs/en/memory) |
-| `FIRMA.md`, `DECYZJE.md`, `STYL.md`, `WIEDZA/` | company facts, dated decisions, writing style, owner's knowledge | plain Markdown |
-| `skills/<name>/SKILL.md` | agent skills (commands) | [Agent Skills](https://agentskills.io/) |
-| `.claude-plugin/plugin.json` | an agent package to "hire" | [Claude Code plugins](https://code.claude.com/docs/en/plugins) |
-| `.claude/settings.json` | hard blocks and hooks: no sending, no deleting | [settings](https://code.claude.com/docs/en/settings), [hooks](https://code.claude.com/docs/en/hooks) |
-| connectors | mail, calendar, drive | [MCP](https://modelcontextprotocol.io/) |
-
-Agents only write drafts; a human sends. Full walkthrough in Polish: [Jak to robię u siebie](https://tukamil.com/niewidzialna-architektura/jak-to-robie/#agencja-agentow-ta-sama-metoda-u-klientow).
-
----
+The same method runs [Agencja Agentów](https://www.cyfrowypomocnik.com/#agenci): ready-made Claude agents for small businesses, installed into a private company folder on GitHub. Agents write drafts. A human sends. Walkthrough in Polish: [Jak to robię u siebie](https://tukamil.com/niewidzialna-architektura/jak-to-robie/#agencja-agentow-ta-sama-metoda-u-klientow).
 
 ## Contributing
 
-PRs welcome. Keep the style: concise, technical, no fluff. Prose guides go in `guides/` or `patterns/`. Structured data goes in `.agent/`. Every new file needs a line in the file map above.
+PRs welcome. Keep the style: concise, technical, no fluff. Facts about tools and models need an official source link. Prose goes in `guides/` or `patterns/`. Structured data goes in `.agent/`.
 
----
+## Author
 
-<sub>Built by [exhuman](https://github.com/exhuman777) | [github.com/exhuman777/invisible-architecture](https://github.com/exhuman777/invisible-architecture)</sub>
+[github.com/exhuman777](https://github.com/exhuman777)
