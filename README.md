@@ -94,6 +94,10 @@ The same method runs [Agencja Agentów](https://www.cyfrowypomocnik.com/#agenci)
 
 PRs welcome. Keep the style: concise, technical, no fluff. Facts about tools and models need an official source link. Prose goes in `guides/` or `patterns/`. Structured data goes in `.agent/`.
 
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt it, also commercially, as long as you credit the source.
+
 ## Author
 
 [github.com/exhuman777](https://github.com/exhuman777)
